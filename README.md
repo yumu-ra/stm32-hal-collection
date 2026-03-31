@@ -1,2 +1,41 @@
-# stm32-hal-collection
-STM32 HAL Peripheral Drivers Collection — Index repo pointing to oHALyu.
+# STM32 HAL Drivers Collection
+
+这是一个 **STM32 HAL 外设驱动集合的索引仓库**。  
+由于原仓库名称为个人化命名（`oHALyu`，取自「おはよう」+ HAL + yu），
+为了方便大家在 GitHub 上更快搜到这些资源，特此建立本仓库作为入口。
+
+👉 **实际驱动代码请前往主仓库：**
+[**oHALyu »**](https://github.com/yumu-ra/oHALyu)
+
+---
+
+## 🧩 项目初衷
+
+> 时间就是生命。  
+> 如果开发者把大量时间浪费在重复造轮子和到处找库上，  
+> 对整个技术生态来说都是一种损失。
+
+本项目旨在：
+- 整理并开源基于 **STM32 HAL** 的各类外设驱动
+- 减少重复劳动，提高开发效率
+- 邀请更多开发者一起贡献自己的驱动代码
+
+---
+
+## 🚀 适合人群
+
+- STM32 HAL 使用者
+- 希望快速集成外设驱动的工程师
+- 不想重复造轮子的开发者
+
+---
+
+## ☕ 关于名字
+
+- **oHALyu**  
+  取自日语「おはよう（Ohayou）」+「HAL」+「yu」  
+  寓意：**早安，STM32；早安，工程师。**
+
+---
+
+欢迎 Star、Fork，也欢迎你把自己的驱动库 PR 进来 🤝
